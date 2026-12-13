@@ -3,16 +3,11 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/frases-oscuro.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/frases-claro.svg"><img src="./assets/frases-oscuro.svg" alt="Armamos tu página web · Ponemos en marcha tu negocio · Sistemas a medida · Te explicamos todo en criollo" width="620"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/frases-oscuro.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/frases-claro.svg"><img src="./assets/frases-oscuro.svg" alt="Armamos tu página web · Ponemos en marcha tu negocio · Sistemas a medida · Soporte técnico para tu negocio" width="620"></picture>
 </p>
 
 <p align="center">
   <a href="https://pampamaind-dev.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/boton-web-oscuro.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/boton-web-claro.svg"><img src="./assets/boton-web-oscuro.svg" alt="Visitá la web" width="164"></picture></a>&nbsp;&nbsp;<a href="mailto:PampamAInd@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/boton-mail-oscuro.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/boton-mail-claro.svg"><img src="./assets/boton-mail-oscuro.svg" alt="Escribinos" width="142"></picture></a>
-</p>
-
-<p align="center">
-  Somos la gente de sistemas que tu negocio necesita.<br>
-  Te explicamos todo en criollo y nos quedamos cerca.
 </p>
 
 <br>
