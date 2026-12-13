@@ -13,7 +13,11 @@
 <br>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/servicios-oscuro.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/servicios-claro.svg"><img src="./assets/servicios-oscuro.svg" alt="Qué hacemos: páginas web, lanzamos tu negocio y sistemas a medida" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/servicios-titulo-oscuro.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/servicios-titulo-claro.svg"><img src="./assets/servicios-titulo-oscuro.svg" alt="Qué hacemos" width="100%"></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/servicio-web-oscuro.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/servicio-web-claro.webp"><img src="./assets/servicio-web-oscuro.webp" alt="01 Páginas web: tu negocio, visible en internet" width="31%"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/servicio-tijera-oscuro.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/servicio-tijera-claro.webp"><img src="./assets/servicio-tijera-oscuro.webp" alt="02 Lanzamos tu negocio: tienda, cobros y mail listos" width="31%"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/servicio-puzzle-oscuro.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/servicio-puzzle-claro.webp"><img src="./assets/servicio-puzzle-oscuro.webp" alt="03 Sistemas a medida: se adapta a cómo ya trabajás" width="31%"></picture>
 </p>
 
 <p align="center">
@@ -31,7 +35,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:PampamAInd@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contacto-oscuro.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contacto-claro.svg"><img src="./assets/contacto-oscuro.svg" alt="¿Tenés un proyecto en mente? Contactanos." width="100%"></picture></a>
+  <a href="mailto:PampamAInd@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contacto-oscuro.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/contacto-claro.webp"><img src="./assets/contacto-oscuro.webp" alt="¿Tenés un proyecto en mente? Contactanos." width="100%"></picture></a>
 </p>
 
 <p align="center">
